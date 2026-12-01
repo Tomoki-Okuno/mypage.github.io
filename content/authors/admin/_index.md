@@ -37,7 +37,7 @@ education:
   - course: MS in Informatics
     institution: Kyoto University, Japan
     year: 2013
-  - course: BE in Informatics
+  - course: BS in Engineering, Applied Mathematics and Physics
     institution: Kyoto University, Japan
     year: 2011
 
