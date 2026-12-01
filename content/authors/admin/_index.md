@@ -22,8 +22,8 @@ interests:
 - Prediction-powered inference
 - Causal inference
 - Survival analysis
-- Omics and multi-omics data
 - Biological aging and longevity
+- Multi-omics data
 
 # Education to show in About widget
 education:
