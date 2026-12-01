@@ -18,11 +18,11 @@ bio: My research develops machine-learning-assisted methods for causal inference
 
 # Interests to show in About widget
 interests:
-- Double/debiased machine learning
+- Double machine learning
 - Prediction-powered inference
 - Causal inference
 - Survival analysis
-- Omics and multi-omics data (DNA methylation)
+- Omics and multi-omics data
 - Biological aging and longevity
 
 # Education to show in About widget
