@@ -14,15 +14,16 @@ organizations:
   url: https://biostat.ucla.edu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include longevity, that is, extending healthy lifespan by slowing, stopping, and even reversing the aging process.
+bio: My research develops machine-learning-assisted methods for causal inference and survival analysis with real-world health data.
 
 # Interests to show in About widget
 interests:
-- Double machine learning
+- Double/debiased machine learning
 - Prediction-powered inference
 - Causal inference
-- High-dimensional statistics
-- Longevity
+- Survival analysis
+- Omics and multi-omics data (DNA methylation)
+- Biological aging and longevity
 
 # Education to show in About widget
 education:
@@ -80,7 +81,9 @@ highlight_name: true
 # {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/demo_resume.pdf" "newtab" >}}resumé (TBD){{< /staticref >}}.
 ---
 
-I am a PhD Biostatistics candidate and a graduate student researcher at UCLA.
-My current research focuses on extending the state-of-art semiparamertic methods such as double machine learning (DML) and prediction-powered inference (PPI) to new functionals for personalized medicine.
+I am a PhD candidate in Biostatistics and a graduate student researcher at UCLA.
+My research develops machine-learning-assisted methods for causal inference and survival analysis with real-world health data.
+Grounded in semiparametric theory, including double/debiased machine learning and prediction-powered inference, the methods give valid inference even when machine-learned predictions are imperfect or key measurements are available for only some patients.
+I am increasingly interested in applying these tools to omics data, such as DNA methylation, to study biological aging and longevity.
 
 This picture was drawn by my wife, an illustrator (her [instagram](https://www.instagram.com/satoko_artwork/)).
